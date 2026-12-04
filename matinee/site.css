@@ -119,3 +119,35 @@ dialog.lb img{display:block;max-width:94vw;max-height:92vh;border-radius:10px}
 
 footer{border-top:1px solid var(--line);margin-top:72px;padding-top:18px;padding-bottom:44px;color:var(--soft);font-size:14px}
 footer a{color:var(--soft)}
+
+/* animated walkthroughs */
+.demo-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 16px}
+.demo-tabs button{font:600 13.5px/1 "Oswald",sans-serif;letter-spacing:.14em;text-transform:uppercase;background:transparent;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer}
+.demo-tabs button:hover{color:var(--text)}
+.demo-tabs button[aria-selected="true"]{color:var(--amber-ink);background:var(--amber);border-color:var(--amber)}
+.demo-stage{position:relative;display:grid;gap:28px;align-items:center}
+.demo-stage.has-tv{grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
+@media (max-width:760px){.demo-stage.has-tv{grid-template-columns:1fr}.demo-stage.has-tv .phone{max-width:260px;margin:0 auto}}
+.demo-pane{position:relative}
+.demo-screen{position:relative;container-type:inline-size;overflow:hidden;background:#000}
+.desk .demo-screen,.tv .demo-screen{aspect-ratio:1277/719;border-radius:12px;border:1px solid #343944;box-shadow:0 30px 80px -24px rgba(0,0,0,.85),0 0 0 6px #14171b,0 0 120px -40px rgba(226,166,42,.35)}
+.tv .demo-screen{aspect-ratio:16/9;border-radius:6px;box-shadow:0 0 0 10px #111316,0 0 0 12px #2a2e36,0 40px 60px -30px rgba(0,0,0,.9)}
+.tv::after{content:"";display:block;width:22%;height:10px;margin:14px auto 0;border-radius:0 0 8px 8px;background:#1b1e23}
+.phone .demo-screen{aspect-ratio:415/805;border-radius:34px;background:#0d0f12;box-shadow:0 30px 60px -12px rgba(0,0,0,.85)}
+.demo-screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
+.demo-screen img.on{opacity:1}
+.demo-cursor{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;opacity:0;transition:left .9s cubic-bezier(.45,.05,.25,1),top .9s cubic-bezier(.45,.05,.25,1),opacity .3s}
+.demo-cursor.on{opacity:1}
+.demo-cursor::before{content:"";position:absolute;left:-2px;top:-2px;width:22px;height:26px;background:#fff;clip-path:polygon(0 0,0 78%,24% 60%,40% 96%,56% 89%,41% 55%,74% 55%);filter:drop-shadow(0 1px 2px rgba(0,0,0,.8))}
+.phone .demo-cursor::before{width:30px;height:30px;left:-15px;top:-15px;border-radius:50%;clip-path:none;background:rgba(255,255,255,.35);border:2px solid rgba(255,255,255,.85)}
+.demo-cursor i{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;border:3px solid var(--amber);opacity:0;transform:scale(.3)}
+.demo-cursor.tap i{animation:demo-tap .5s ease-out}
+@keyframes demo-tap{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.4)}}
+.demo-type{position:absolute;z-index:2;transform:translateY(-50%);padding:.15em .1em;color:#EDE3C8;font-weight:600;white-space:pre;font-family:"Segoe UI",system-ui,sans-serif}
+.demo-type:not(:empty)::after{content:"";display:inline-block;width:2px;height:1em;margin-left:2px;vertical-align:-.12em;background:currentColor;animation:demo-blink 1s steps(1) infinite}
+@keyframes demo-blink{50%{opacity:0}}
+.demo-badge{position:absolute;left:50%;bottom:9%;z-index:3;transform:translate(-50%,12px);opacity:0;transition:opacity .35s,transform .35s;background:var(--amber);color:var(--amber-ink);font:600 2.1cqw/1 "Oswald",sans-serif;letter-spacing:.08em;padding:1.1cqw 1.8cqw;border-radius:999px;white-space:nowrap}
+.demo-badge.on{opacity:1;transform:translate(-50%,0)}
+.demo-cap{grid-column:1/-1;margin:2px 0 0;min-height:1.65em;color:var(--soft);font-size:16px}
+.demo-pp{position:absolute;right:0;bottom:-2px;z-index:4;font:600 12px/1 "Oswald",sans-serif;letter-spacing:.14em;text-transform:uppercase;background:rgba(14,16,19,.75);color:var(--text);border:1px solid #3a3f48;border-radius:999px;padding:7px 12px;cursor:pointer}
+.demo-cap{padding-right:90px}
