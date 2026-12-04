@@ -3,6 +3,7 @@
 <p align="center"><b>Your own movies and shows, on every screen at home.</b></p>
 <p align="center">
   <a href="https://greynettech.github.io/matinee/">Website</a> ·
+  <a href="https://greynettech.github.io/matinee/why">Why Matinee?</a> ·
   <a href="https://greynettech.github.io/matinee/download">Download</a> ·
   <a href="https://greynettech.github.io/matinee/getting-started">Get started</a> ·
   <a href="https://greynettech.github.io/matinee/help">Help</a> ·
