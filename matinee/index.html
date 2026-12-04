@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matinee</title>
 <meta name="description" content="Your own movies and shows, from your Matinee server, on Roku, Android, Windows and the web.">
+<meta property="og:title" content="Matinee">
+<meta property="og:description" content="Your own movies and shows, on every screen at home.">
+<meta property="og:image" content="https://greynettech.github.io/matinee/shots/web-home.jpg">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="site.css">
 <!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
@@ -15,40 +18,82 @@
   <nav><a href="download">Download</a><a href="getting-started">Get started</a><a href="help">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
 </header>
 <main>
-<h1>Your own movies and shows, on every screen at home.</h1>
-<!-- This is the day the LORD has made; We will rejoice and be glad in it. (Psalm 118:24) -->
-<p class="lead">Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows and any web browser.</p>
-<p>It reads your own Movies, TV Shows and Anime folders and plays them anywhere in your home. There are no accounts with us, no ads and no tracking. Your library, profiles and watch history stay on your server.</p>
-<p><span class="tag">In beta</span></p>
+<section class="hero">
+  <div>
+    <p class="eyebrow">Now showing · Beta</p>
+    <h1>Your own movies and shows, on <em>every screen</em> at home.</h1>
+    <!-- This is the day the LORD has made; We will rejoice and be glad in it. (Psalm 118:24) -->
+    <p class="lead">Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows and any web browser.</p>
+    <p class="soft">No accounts with us, no ads, no tracking. Your library, profiles and watch history stay on your server.</p>
+    <div class="btns">
+      <a class="btn primary" href="download"><span class="tri"></span>Download</a>
+      <a class="btn" href="download#roku">Roku beta</a>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="screen"><img src="shots/web-home.jpg" width="1312" height="715" alt="Matinee's Home page in a web browser: a featured film across the top and rows of posters below"></div>
+    <img class="phone" src="shots/phone-home.jpg" width="430" height="695" alt="Matinee's Home page on a phone">
+  </div>
+</section>
 
-<h2>What it does</h2>
-<ul>
-  <li><b>Who's watching.</b> A profile for each person, with kids' profiles kept to what suits them.</li>
-  <li><b>Carry on where you left off.</b> Stop on the TV and pick up on your phone.</li>
-  <li><b>Browse your way.</b> By library, genre, holiday and mood, with a search that covers titles and people.</li>
-  <li><b>Set up in the browser.</b> First-run setup takes you through naming the server, your media folders, metadata and the admin sign-in, and every setting after that lives under Admin.</li>
-  <li><b>Pair a TV with a code.</b> No typing passwords on a remote: the TV shows a short code and you enter it on your phone.</li>
-</ul>
+<section class="band">
+  <h2>Feels like a night at the pictures</h2>
+  <p class="soft">Everything you'd expect from a streaming service, playing what you already own.</p>
+  <div class="features">
+    <div class="feature"><span class="n">01</span><h3>Who's watching</h3><p>A profile for each person, each with their own list, ratings and progress. Kids' profiles only show what suits them.</p></div>
+    <div class="feature"><span class="n">02</span><h3>Pick up anywhere</h3><p>Stop on the living-room TV and carry on in bed on your phone, right where you left off.</p></div>
+    <div class="feature"><span class="n">03</span><h3>Browse your way</h3><p>By library, genre, holiday and mood, with Featured picks, a Top 10 for your house and a search that covers titles and people.</p></div>
+    <div class="feature"><span class="n">04</span><h3>Pair a TV with a code</h3><p>No typing passwords with a remote: the TV shows a short code and you enter it on your phone.</p></div>
+    <div class="feature"><span class="n">05</span><h3>Set up in the browser</h3><p>First-run setup walks you through it, and every setting lives under Admin. No config files.</p></div>
+    <div class="feature"><span class="n">06</span><h3>Yours, privately</h3><p>Matinee runs at home and sends nothing to us. Watching from away is up to you, through your own VPN.</p></div>
+  </div>
+</section>
 
-<h2>Where it runs</h2>
-<div class="cards">
-  <div class="card"><h3>Server</h3><p>TrueNAS, Unraid, Docker, Linux and Windows.</p><a class="go" href="download#server">Install the server</a></div>
-  <div class="card"><h3>Roku</h3><p>Beta app, added to your Roku account with an access code.</p><a class="go" href="download#roku">Get the Roku beta</a></div>
-  <div class="card"><h3>Android TV &amp; phones</h3><p>Downloaded straight from your own Matinee server.</p><a class="go" href="download#android">Get the Android app</a></div>
-  <div class="card"><h3>Windows</h3><p>Desktop app, also downloaded from your server.</p><a class="go" href="download#windows">Get the Windows app</a></div>
-  <div class="card"><h3>Web browser</h3><p>Built into every Matinee server. Nothing to install.</p><a class="go" href="download#web">Open in a browser</a></div>
-</div>
+<section class="split">
+  <figure class="shot"><img src="shots/web-title.jpg" width="1408" height="500" alt="A title page: the film's name, details, description, Play, Play on TV, Trailer, My List and Rate, with More like this below" loading="lazy"><figcaption>Every title gets its own page, with Play on TV, trailers, ratings and More like this.</figcaption></figure>
+  <div>
+    <p class="eyebrow">Title pages</p>
+    <h2 style="margin-top:0">Everything about a film, one click away</h2>
+    <p>Artwork, details and a description come in by themselves. Send it to the TV from your phone, rate it, add it to your list, or find something like it.</p>
+  </div>
+</section>
 
-<h2>How it works</h2>
-<ol class="steps">
-  <li><b>Install the server</b> on the computer or NAS that holds your media. <a href="download#server">Download</a></li>
-  <li><b>Run first-run setup</b> in a browser and point Matinee at your folders. <a href="getting-started">Get started</a></li>
-  <li><b>Add your screens.</b> Install the apps and pair each TV with a code.</li>
-</ol>
+<section class="split flip">
+  <figure class="shot"><img src="shots/web-library.jpg" width="1408" height="715" alt="The Movies library: genre filters, sorting, and a grid of posters with titles and years" loading="lazy"><figcaption>Libraries sort A to Z, by newest, recently added or top rated, and filter by genre.</figcaption></figure>
+  <div>
+    <p class="eyebrow">Your libraries</p>
+    <h2 style="margin-top:0">Your whole collection, neatly shelved</h2>
+    <p>Point Matinee at your Movies, TV Shows and Anime folders. It reads them, never changes them, and keeps up as you add more.</p>
+  </div>
+</section>
 
-<h2>Need a hand?</h2>
-<p>See <a href="help">Help</a> for common questions, or <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">open an issue on GitHub</a>. Issues are public, so please don't include personal information.</p>
+<section class="band">
+  <h2>On the big screen</h2>
+  <p class="soft">Matinee for Roku asks once for your server's address, then you pair it from your phone.</p>
+  <div class="gallery">
+    <figure class="shot"><img src="shots/roku-welcome.jpg" width="1280" height="720" alt="Matinee on Roku: the Admit One welcome ticket, asking for the server's address" loading="lazy"><figcaption>First start on a Roku: enter your server's address.</figcaption></figure>
+    <figure class="shot"><img src="shots/roku-pair.jpg" width="1280" height="720" alt="Matinee on Roku: a six-letter pairing code to enter on your phone or computer" loading="lazy"><figcaption>Then pair it with a short code from your phone.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Where it runs</h2>
+  <div class="platforms">
+    <a class="platform" href="download#server"><b>Server</b><span>TrueNAS, Unraid, Docker, Linux, Windows</span><span class="tag soon">Coming soon</span></a>
+    <a class="platform" href="download#roku"><b>Roku</b><span>Add it with an access code</span><span class="tag">Beta</span></a>
+    <a class="platform" href="download#android"><b>Android</b><span>TV boxes, phones and tablets</span><span class="tag">Beta</span></a>
+    <a class="platform" href="download#windows"><b>Windows</b><span>Desktop app</span><span class="tag">Beta</span></a>
+    <a class="platform" href="download#web"><b>Web</b><span>Any modern browser</span><span class="tag">Beta</span></a>
+  </div>
+</section>
+
+<section class="cta">
+  <div><p class="eyebrow" style="margin-bottom:8px">Admit one</p><h2>Set up your own Matinee</h2></div>
+  <div class="btns"><a class="btn primary" href="getting-started"><span class="tri"></span>Get started</a><a class="btn" href="help">Help</a></div>
+</section>
+<p class="soft" style="font-size:13.5px;margin-top:22px">Screenshots use a made-up demo library. Matinee doesn't come with any movies or shows; it plays the ones you already have.</p>
 </main>
-<footer>Matinee · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
+<footer>Matinee · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a> · <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">Report a problem</a></footer>
+<script src="site.js"></script>
 </body>
 </html>
