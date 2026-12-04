@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download · Matinee</title>
+<meta name="description" content="Install the Matinee server, and get Matinee for Roku, Android, Windows and the web.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="site.css">
+<!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="mark.png" alt="">MATINEE</a>
+  <nav><a href="download" aria-current="page">Download</a><a href="getting-started">Get started</a><a href="help">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
+</header>
+<main>
+<h1>Download</h1>
+<p class="lead">Start with the server, then add the apps for your screens.</p>
+<!-- Every good gift and every perfect gift is from above, and comes down from the Father of lights. (James 1:17) -->
+
+<div class="note">Matinee is in beta. Things may change between versions, and some downloads aren't ready yet: they're marked <span class="tag soon">Coming soon</span>.</div>
+
+<h2 id="server">Server</h2>
+<p>The server holds your library, profiles and watch history, and streams to every app. Install it on the computer or NAS where your media lives.</p>
+<div class="cards">
+  <div class="card"><span class="tag soon">Coming soon</span><h3>TrueNAS</h3><p>TrueNAS 24.10 or newer, as a custom app. Intel graphics are used for video conversion when the NAS has them.</p></div>
+  <div class="card"><span class="tag soon">Coming soon</span><h3>Unraid</h3><p>A Docker container from the Unraid Docker page.</p></div>
+  <div class="card"><span class="tag soon">Coming soon</span><h3>Docker</h3><p>docker compose, on any Linux machine or NAS that runs containers.</p></div>
+  <div class="card"><span class="tag soon">Coming soon</span><h3>Linux</h3><p>Packages for common Linux systems.</p></div>
+  <div class="card"><span class="tag soon">Coming soon</span><h3>Windows</h3><p>An installer for a Windows PC that holds your media.</p></div>
+</div>
+<p><b>What the server needs:</b> your media in Movies, TV Shows and/or Anime folders, a folder for Matinee's own data (keep it backed up), and one network port (8097 unless you change it). Matinee only reads your media folders and never changes them.</p>
+<p>After installing, follow <a href="getting-started">Get started</a>.</p>
+
+<h2 id="roku">Roku <span class="tag">Beta</span></h2>
+<p>Matinee for Roku is in beta. It isn't in the Roku Streaming Store yet, so you add it to your Roku account with this access code:</p>
+<div class="code" aria-label="Roku beta access code">JHVRZ5C</div>
+<ol class="steps">
+  <li>On a phone or computer, go to <a href="https://my.roku.com/account/add?channel=JHVRZ5C">my.roku.com/account/add</a> and sign in with the Roku account your TV uses.</li>
+  <li>Enter the code <code>JHVRZ5C</code> (the link above fills it in for you) and choose <b>Add channel</b>.</li>
+  <li>Roku warns that this is a beta app that it hasn't certified. Choose <b>OK</b>, then <b>Yes, add channel</b>.</li>
+  <li>On the Roku, go to <b>Settings &gt; System &gt; Software update &gt; Check now</b>. Matinee appears on the Home screen within a few minutes. If you skip this, the Roku adds it by itself within a day.</li>
+  <li>Open Matinee. The first time, it asks for your server's address, for example <code>http://192.168.1.20:8097</code>. You'll find the address in your browser when you open Matinee, or under Admin.</li>
+  <li>The TV shows a short code. On your phone or computer, open Matinee, then your profile menu (top right), then <b>Pair a TV</b>, and enter the code.</li>
+  <li>Choose whether the TV always uses one profile or asks "Who's watching?" each time. You're done.</li>
+</ol>
+<p class="soft">You need Roku OS 15.1 or newer (Settings &gt; System &gt; About). A Roku beta app is open to 20 people at a time and lasts up to 120 days. When a new beta replaces it, this page will have the new code. To remove Matinee, highlight it on the Home screen, press <b>✱</b> and choose <b>Remove app</b>.</p>
+
+<h2 id="android">Android TV and Android phones</h2>
+<p>The Android app works on Android TV boxes (such as the NVIDIA Shield) and on Android phones and tablets. It comes from your own Matinee server, not the Play Store:</p>
+<ol class="steps">
+  <li>On the Android device, open your Matinee server's address in the browser and sign in.</li>
+  <li>Open your profile menu (top right) and choose <b>Get the Android app</b>.</li>
+  <li>Open the downloaded file. Android asks you to allow installs from this source the first time: allow it, then choose <b>Install</b>.</li>
+  <li>Open Matinee and enter your server's address. On a TV, pair it with a code as for Roku.</li>
+</ol>
+<p class="soft">On an Android TV without a browser, a file-transfer app such as "Send files to TV" can carry the downloaded file over from your phone.</p>
+
+<h2 id="windows">Windows</h2>
+<ol class="steps">
+  <li>Open your Matinee server's address in a browser on the PC and sign in.</li>
+  <li>Open your profile menu and choose <b>Get the Windows app</b>.</li>
+  <li>Run the downloaded setup and open Matinee from the Start menu.</li>
+</ol>
+<p class="soft">Windows may show a SmartScreen warning because the app is new. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+
+<h2 id="web">Web browser</h2>
+<p>Every Matinee server includes the web app. Open the server's address in Chrome, Edge, Firefox or Safari, for example <code>http://192.168.1.20:8097</code>, and sign in. There's nothing to install.</p>
+
+<h2>Coming later</h2>
+<p>iPhone and iPad, Apple TV, Fire TV and smart-TV apps aren't available yet. Ask for the ones you'd like by <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">opening an issue</a>.</p>
+</main>
+<footer>Matinee · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
+</body>
+</html>

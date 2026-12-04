@@ -6,39 +6,49 @@
 <title>Matinee</title>
 <meta name="description" content="Your own movies and shows, from your Matinee server, on Roku, Android, Windows and the web.">
 <link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="site.css">
 <!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
-<style>
-@font-face{font-family:"Oswald";src:url(Oswald-SemiBold-latin.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--ground:#121417;--text:#E6D8B5;--soft:#B3A88F;--line:#2A2E36;--red:#A8452F;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--text);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
-header,main,footer{max-width:760px;margin:0 auto;padding-left:24px;padding-right:24px}
-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:28px;padding-bottom:18px;border-bottom:2px solid var(--line)}
-.brand{display:inline-flex;align-items:center;gap:12px;font:600 18px/1 "Oswald",sans-serif;letter-spacing:.2em;color:var(--text);text-decoration:none}
-.brand img{width:40px;height:30px}
-nav a{font:600 14px/1 "Oswald",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-decoration:none;margin-left:20px;padding-bottom:6px}
-nav a:hover{color:var(--text)}
-h1{font:600 44px/1.12 "Oswald",sans-serif;letter-spacing:.02em;margin:48px 0 16px}
-.lead{font-size:20px}
-.beta{display:inline-block;font:600 13px/1 "Oswald",sans-serif;letter-spacing:.16em;text-transform:uppercase;border:2px solid var(--red);padding:6px 10px;margin-top:8px}
-a{color:var(--text);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
-footer{border-top:2px solid var(--line);margin-top:56px;padding-top:16px;padding-bottom:40px;color:var(--soft);font-size:14px}
-footer a{color:var(--soft)}
-</style>
 </head>
 <body>
 <header>
   <a class="brand" href="./"><img src="mark.png" alt="">MATINEE</a>
-  <nav><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
+  <nav><a href="download">Download</a><a href="getting-started">Get started</a><a href="help">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
 </header>
 <main>
 <h1>Your own movies and shows, on every screen at home.</h1>
 <!-- This is the day the LORD has made; We will rejoice and be glad in it. (Psalm 118:24) -->
-<p class="lead">Matinee plays the movies and shows from your own Matinee server on Roku, Android, Windows and in a web browser.</p>
-<p>Pick who's watching, carry on where you left off, browse by library, holiday and mood, and search titles and people.</p>
-<p>You need a Matinee server. On a Roku, enter the server's address the first time Matinee starts, then pair the TV from your phone or computer with a short code.</p>
-<p class="beta">In beta</p>
+<p class="lead">Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows and any web browser.</p>
+<p>It reads your own Movies, TV Shows and Anime folders and plays them anywhere in your home. There are no accounts with us, no ads and no tracking. Your library, profiles and watch history stay on your server.</p>
+<p><span class="tag">In beta</span></p>
+
+<h2>What it does</h2>
+<ul>
+  <li><b>Who's watching.</b> A profile for each person, with kids' profiles kept to what suits them.</li>
+  <li><b>Carry on where you left off.</b> Stop on the TV and pick up on your phone.</li>
+  <li><b>Browse your way.</b> By library, genre, holiday and mood, with a search that covers titles and people.</li>
+  <li><b>Set up in the browser.</b> First-run setup takes you through naming the server, your media folders, metadata and the admin sign-in, and every setting after that lives under Admin.</li>
+  <li><b>Pair a TV with a code.</b> No typing passwords on a remote: the TV shows a short code and you enter it on your phone.</li>
+</ul>
+
+<h2>Where it runs</h2>
+<div class="cards">
+  <div class="card"><h3>Server</h3><p>TrueNAS, Unraid, Docker, Linux and Windows.</p><a class="go" href="download#server">Install the server</a></div>
+  <div class="card"><h3>Roku</h3><p>Beta app, added to your Roku account with an access code.</p><a class="go" href="download#roku">Get the Roku beta</a></div>
+  <div class="card"><h3>Android TV &amp; phones</h3><p>Downloaded straight from your own Matinee server.</p><a class="go" href="download#android">Get the Android app</a></div>
+  <div class="card"><h3>Windows</h3><p>Desktop app, also downloaded from your server.</p><a class="go" href="download#windows">Get the Windows app</a></div>
+  <div class="card"><h3>Web browser</h3><p>Built into every Matinee server. Nothing to install.</p><a class="go" href="download#web">Open in a browser</a></div>
+</div>
+
+<h2>How it works</h2>
+<ol class="steps">
+  <li><b>Install the server</b> on the computer or NAS that holds your media. <a href="download#server">Download</a></li>
+  <li><b>Run first-run setup</b> in a browser and point Matinee at your folders. <a href="getting-started">Get started</a></li>
+  <li><b>Add your screens.</b> Install the apps and pair each TV with a code.</li>
+</ol>
+
+<h2>Need a hand?</h2>
+<p>See <a href="help">Help</a> for common questions, or <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">open an issue on GitHub</a>. Issues are public, so please don't include personal information.</p>
 </main>
-<footer>Matinee · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
+<footer>Matinee · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
 </body>
 </html>

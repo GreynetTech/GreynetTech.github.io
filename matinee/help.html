@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Matinee</title>
+<meta name="description" content="Common questions, fixes and where to get support for Matinee.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="site.css">
+<!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="mark.png" alt="">MATINEE</a>
+  <nav><a href="download">Download</a><a href="getting-started">Get started</a><a href="help" aria-current="page">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
+</header>
+<main>
+<h1>Help</h1>
+<p class="lead">Common questions first, then where to ask.</p>
+<!-- Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you. (Matthew 7:7) -->
+
+<h2>About Matinee</h2>
+<details><summary>Does Matinee cost anything?</summary><p>No. Matinee is free while it is in beta.</p></details>
+<details><summary>Do I need an account with you?</summary><p>No. Your sign-in lives on your own server, and we never see it. See the <a href="privacy">Privacy Policy</a>.</p></details>
+<details><summary>Does Matinee come with movies or shows?</summary><p>No. Matinee plays media you already have, from your own folders. You are responsible for what you put on your server; see the <a href="terms">Terms of Use</a>.</p></details>
+<details><summary>Which devices does it work on?</summary><p>Roku (beta), Android TV, Android phones and tablets, Windows, and any modern web browser. See <a href="download">Download</a>.</p></details>
+
+<h2>Roku</h2>
+<details><summary>The access code isn't accepted</summary><p>Make sure you're signed in at my.roku.com with the same Roku account as the TV, and type the code exactly: <code>JHVRZ5C</code>. If Roku says the beta is full or has ended, <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">open an issue</a> and we'll post a new code on the <a href="download#roku">Download</a> page.</p></details>
+<details><summary>I added it, but Matinee isn't on the TV</summary><p>On the Roku go to Settings &gt; System &gt; Software update &gt; Check now, then look at the end of your Home screen apps. Otherwise the Roku adds it by itself within a day.</p></details>
+<details><summary>The TV can't reach my server</summary><ul><li>Check the address includes <code>http://</code> and the port, for example <code>http://192.168.1.20:8097</code>.</li><li>Open the same address in a browser on your phone on the same Wi-Fi. If that fails too, the server isn't running or the port is different.</li><li>To change the address later, highlight Matinee on the Home screen, press <b>✱</b> and remove and re-add it.</li></ul></details>
+<details><summary>The pairing code doesn't work</summary><p>Codes expire after 10 minutes. Close and reopen Matinee on the TV for a new one, and enter it from <b>Pair a TV</b> in your profile menu. Kids' profiles can't pair TVs: use an adult profile.</p></details>
+
+<h2>Playback</h2>
+<details><summary>Videos buffer or stutter</summary><ul><li>Wired network for the server and the TV helps most.</li><li>If the server has Intel graphics, make sure the graphics device is passed to Matinee in your install, so it can convert video quickly.</li><li>Older or smaller TV sticks may need Matinee to convert high-bitrate 4K files; a stronger server handles this better.</li></ul></details>
+<details><summary>Subtitles are missing</summary><p>Matinee reads subtitles inside the video file and <code>.srt</code>, <code>.ass</code>, <code>.ssa</code> and <code>.vtt</code> files next to it with the same name, such as <code>Arrival (2016).en.srt</code>. Pick them in the player's options.</p></details>
+
+<h2>Library</h2>
+<details><summary>A movie or show has the wrong artwork or details</summary><p>Check the folder name has the title and year, like <code>Arrival (2016)</code>, and that episodes use <code>S01E01</code> numbering. Then rescan from Admin. See <a href="getting-started">Get started</a> for the layout.</p></details>
+<details><summary>New files don't appear</summary><p>Matinee scans on a schedule you set under Admin &gt; Server. Start a scan by hand from Admin to see them straight away.</p></details>
+
+<h2>Server</h2>
+<details><summary>I changed the port and now can't connect</summary><p>The new port is used after Admin &gt; Server &gt; <b>Restart server</b>. If your install maps a port (rather than using host networking), change the mapping to the same number. If the new port can't be used, Matinee goes back to the last port that worked and says so on Admin &gt; Server.</p></details>
+<details><summary>How do I back up Matinee?</summary><p>Everything Matinee knows (settings, profiles, watch history) lives in its data folder, and it keeps its own backups there too. Copy that folder to another drive now and then.</p></details>
+<details><summary>Can I watch away from home?</summary><p>Yes, if you set up remote access yourself, for example a VPN into your home network. Matinee doesn't open your network to the internet on its own.</p></details>
+
+<h2 id="support">Still stuck?</h2>
+<p><a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">Open an issue on GitHub</a>. Tell us which device and Matinee version you're using, what you did and what happened. Issues are public, so please don't include your server's address, passwords or other personal information.</p>
+</main>
+<footer>Matinee · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
+</body>
+</html>
