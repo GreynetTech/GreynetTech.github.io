@@ -10,6 +10,8 @@
 </p>
 <p align="center"><img src="https://img.shields.io/badge/status-beta-A8452F" alt="Status: beta"> <img src="https://img.shields.io/badge/Roku-beta-6C3C97" alt="Roku: beta"> <img src="https://img.shields.io/badge/price-free-2E7D32" alt="Price: free"></p>
 
+<p align="center"><img src="matinee/shots/web-home.jpg" alt="Matinee Home page" width="820"></p>
+
 ---
 
 Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows and any web
@@ -49,6 +51,11 @@ accounts with us, no ads and no tracking: your library, profiles and watch histo
 Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/download#roku)
 
 ## Features
+
+<p align="center"><img src="matinee/shots/web-title.jpg" alt="Title page" width="49%"> <img src="matinee/shots/web-library.jpg" alt="Movies library" width="49%"></p>
+<p align="center"><img src="matinee/shots/roku-welcome.jpg" alt="Roku welcome" width="49%"> <img src="matinee/shots/roku-pair.jpg" alt="Roku pairing code" width="49%"></p>
+
+<sub>Screenshots use a made-up demo library.</sub>
 
 - **Who's watching:** a profile for each person, with kids' profiles.
 - **Carry on where you left off** on any screen.
