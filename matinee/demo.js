@@ -8,13 +8,13 @@
       label: "Pick and play",
       panes: { s: "desk" },
       steps: [
-        { pane: "s", src: "demo/home.jpg", cap: "Home shows the day's picks, each with a reason, what you were watching and rows for your house.", cursor: [62, 60] },
+        { pane: "s", src: "demo/home.jpg?v=6", cap: "Home shows the day's picks, each with a reason, what you were watching and rows for your house.", cursor: [62, 60] },
         { wait: 900 },
         { pane: "s", cursor: [21.3, 29.5], click: true },
-        { pane: "s", src: "demo/title.jpg", cap: "Every title has its own page: episodes, trailer, ratings and Play on TV.", cursor: [21.3, 29.5] },
+        { pane: "s", src: "demo/title.jpg?v=6", cap: "Every title has its own page: episodes, trailer, ratings and Play on TV.", cursor: [21.3, 29.5] },
         { wait: 1200 },
         { pane: "s", cursor: [9.2, 49.0], click: true },
-        { pane: "s", src: "demo/player.jpg", cap: "Press Play. Next time it picks up right where you stopped.", cursor: [56, 42] },
+        { pane: "s", src: "demo/player.jpg?v=6", cap: "Press Play. Next time it picks up right where you stopped.", cursor: [56, 42] },
         { wait: 2800 }
       ]
     },
@@ -22,11 +22,11 @@
       label: "Search",
       panes: { s: "desk" },
       steps: [
-        { pane: "s", src: "demo/home.jpg", cap: "Looking for something? Start typing.", cursor: [55, 30] },
+        { pane: "s", src: "demo/home.jpg?v=6", cap: "Looking for something? Start typing.", cursor: [55, 30] },
         { wait: 700 },
         { pane: "s", cursor: [82.0, 8.9], click: true },
         { pane: "s", type: { x: 77.8, y: 8.9, text: "light", size: 1.12, bg: "#121318", w: 9 } },
-        { pane: "s", src: "demo/search.jpg", cap: "Titles and people turn up as you type.", clearType: true },
+        { pane: "s", src: "demo/search.jpg?v=6", cap: "Titles and people turn up as you type.", clearType: true },
         { wait: 1200 },
         { pane: "s", cursor: [9.1, 63.6] },
         { wait: 2200 }
@@ -36,10 +36,10 @@
       label: "Browse",
       panes: { s: "desk" },
       steps: [
-        { pane: "s", src: "demo/lib-all.jpg", cap: "Each library is a wall of posters, A to Z.", cursor: [50, 55] },
+        { pane: "s", src: "demo/lib-all.jpg?v=6", cap: "Each library is a wall of posters, A to Z.", cursor: [50, 55] },
         { wait: 1000 },
         { pane: "s", cursor: [28.5, 22.5], click: true },
-        { pane: "s", src: "demo/lib-drama.jpg", cap: "Filter by genre, or sort by newest, recently added or top rated." },
+        { pane: "s", src: "demo/lib-drama.jpg?v=6", cap: "Filter by genre, or sort by newest, recently added or top rated." },
         { wait: 900 },
         { pane: "s", cursor: [91.3, 16.8] },
         { wait: 2400 }
@@ -49,17 +49,17 @@
       label: "Pair a TV",
       panes: { tv: "tv", ph: "phone" },
       steps: [
-        { pane: "tv", src: "shots/roku-pair.jpg" },
-        { pane: "ph", src: "demo/phone-home.jpg", cap: "The TV shows a short code. Grab your phone.", cursor: [55, 55] },
+        { pane: "tv", src: "shots/roku-pair.jpg?v=6" },
+        { pane: "ph", src: "demo/phone-home.jpg?v=6", cap: "The TV shows a short code. Grab your phone.", cursor: [55, 55] },
         { wait: 900 },
         { pane: "ph", cursor: [87.2, 94.9], click: true },
-        { pane: "ph", src: "demo/phone-menu.jpg", cap: "Open your profile menu and choose Pair a TV." },
+        { pane: "ph", src: "demo/phone-menu.jpg?v=6", cap: "Open your profile menu and choose Pair a TV." },
         { wait: 500 },
         { pane: "ph", cursor: [16.4, 47.6], click: true },
-        { pane: "ph", src: "demo/phone-pair.jpg", cap: "Enter the code from the TV." },
+        { pane: "ph", src: "demo/phone-pair.jpg?v=6", cap: "Enter the code from the TV." },
         { pane: "ph", cursor: [50, 32.7], click: true },
         { pane: "ph", type: { x: 11.6, y: 32.7, text: "NAV 7B2", size: 5.3, spacing: ".22em" } },
-        { pane: "ph", src: "demo/phone-pair-typed.jpg", clearType: true },
+        { pane: "ph", src: "demo/phone-pair-typed.jpg?v=6", clearType: true },
         { pane: "ph", cursor: [16.9, 50.7], click: true },
         { pane: "tv", badge: "TV paired", cap: "Done. The TV signs in, no passwords typed with a remote." },
         { wait: 3000 }
