@@ -19,18 +19,20 @@
 <p class="lead">Start with the server, then add the apps for your screens.</p>
 <!-- Every good gift and every perfect gift is from above, and comes down from the Father of lights. (James 1:17) -->
 
-<div class="note">Matinee is in beta. Things may change between versions, and some downloads aren't ready yet: they're marked <span class="tag soon">Coming soon</span>.</div>
+<div class="note">Matinee is in beta. Things may change between versions, and the current release is <b>0.5.0 beta (build 210)</b>. Every file, with release notes and checksums: <a href="https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210">the release on GitHub</a>.</div>
 
 <h2 id="server">Server</h2>
 <p>The server holds your library, profiles and watch history, and streams to every app. Install it on the computer or NAS where your media lives.</p>
 <div class="cards">
-  <div class="card"><span class="tag soon">Coming soon</span><h3>TrueNAS</h3><p>TrueNAS 24.10 or newer, as a custom app. Intel graphics are used for video conversion when the NAS has them.</p></div>
-  <div class="card"><span class="tag soon">Coming soon</span><h3>Unraid</h3><p>A Docker container from the Unraid Docker page.</p></div>
-  <div class="card"><span class="tag soon">Coming soon</span><h3>Docker</h3><p>docker compose, on any Linux machine or NAS that runs containers.</p></div>
-  <div class="card"><span class="tag soon">Coming soon</span><h3>Linux</h3><p>Packages for common Linux systems.</p></div>
-  <div class="card"><span class="tag soon">Coming soon</span><h3>Windows</h3><p>An installer for a Windows PC that holds your media.</p></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>Windows</h3><p>An installer that runs Matinee as a Windows service, so it starts with the PC. Windows 10 or 11, 64-bit. Setup suggests your media folders.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-Server-Setup-0.5-6d63b23.exe">Download .exe</a></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>Ubuntu and Debian</h3><p>Tested on Ubuntu 24.04 and 22.04 LTS and Debian 12 and 13. Install with Jellyfin's ffmpeg: <code>sudo apt install jellyfin-ffmpeg8 ./matinee-server_…_amd64.deb</code>. Other Linux: the tarball.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/matinee-server_0.5.0-210.g6d63b23_amd64.deb">.deb</a> &nbsp; <a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/matinee-server-linux-x64-0.5.0-210.g6d63b23.tar.gz">Tarball</a></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>Flatpak</h3><p>Matinee Server for any Linux desktop with Flatpak, ffmpeg included: <code>flatpak install --user</code> the file.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-Server-0.5.0-210.g6d63b23-x86_64.flatpak">Download .flatpak</a></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>Docker</h3><p>The Docker image, for any Linux machine or NAS that runs containers: <code>gunzip -c file | docker load</code>.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/matinee-server-docker-0.5.0-210.g6d63b23.tar.gz">Docker image</a></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>TrueNAS</h3><p>TrueNAS 24.10 or newer: load the Docker image, then Apps &gt; Discover Apps &gt; Install via YAML.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/matinee.yaml">matinee.yaml</a></div>
+  <div class="card"><span class="tag">0.5.0</span><h3>Unraid</h3><p>Load the Docker image, then add the container from this template.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/matinee.xml">matinee.xml</a></div>
+  <div class="card"><span class="tag soon">Experimental</span><h3>ARM64</h3><p>Early builds for ARM64 Linux (Docker, tarball, .deb) and Windows on ARM, tested under emulation only.</p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210">On the release page</a></div>
 </div>
-<p><b>What the server needs:</b> your media in Movies, TV Shows and/or Anime folders, a folder for Matinee's own data (keep it backed up), and one network port (8097 unless you change it). Matinee only reads your media folders and never changes them.</p>
+<p><b>What the server needs:</b> your media in Movies, TV Shows and/or Anime folders, a folder for Matinee's own data (keep it backed up), and one network port (8097 unless you change it). Graphics are optional: Intel, AMD and NVIDIA are all used for video conversion, and Matinee uses the processor when there are none. Matinee doesn't change your media unless you ask it to, for example deleting a damaged file from Media Integrity.</p>
 <p>After installing, follow <a href="getting-started">Get started</a>.</p>
 
 <h2 id="roku">Roku <span class="tag">Beta</span></h2>
@@ -59,6 +61,7 @@
   <li>Open the downloaded file. Android asks you to allow installs from this source the first time: allow it, then choose <b>Install</b>.</li>
   <li>Open Matinee and enter your server's address. On a TV, pair it with a code as for Roku.</li>
 </ol>
+<p><b>Offline downloads:</b> on a phone or tablet, a title page has <b>Download</b> (a film, an episode, the next three episodes or a season, in Standard, Data saver or Original quality). <b>Downloads</b> in the profile menu opens them, even without the server. An admin can turn downloads on per household.</p>
 <p class="soft">On an Android TV without a browser, a file-transfer app such as "Send files to TV" can carry the downloaded file over from your phone.</p>
 
 <h2 id="windows">Windows</h2>
@@ -68,6 +71,10 @@
   <li>Run the downloaded setup and open Matinee from the Start menu.</li>
 </ol>
 <p class="soft">Windows may show a SmartScreen warning because the app is new. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+
+<h2 id="linux">Linux desktop <span class="tag">Beta</span></h2>
+<p>A Matinee app for Linux desktops, packaged as a Flatpak: <code>flatpak install --user Matinee-0.1.0-x86_64.flatpak</code>. The first time it opens, it asks for your server's address.</p>
+<p><a class="go" href="https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-0.1.0-x86_64.flatpak">Download the Linux app</a></p>
 
 <h2 id="web">Web browser</h2>
 <figure class="shot" style="margin:18px 0"><img src="shots/web-home.jpg" width="1312" height="715" alt="Matinee in a web browser" loading="lazy"><figcaption>The web app, built into every server.</figcaption></figure>

@@ -15,7 +15,7 @@
 
 ---
 
-Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows and any web
+Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows, Linux and any web
 browser. It reads your own Movies, TV Shows and Anime folders and plays them anywhere in your home. There are no
 accounts with us, no ads and no tracking: your library, profiles and watch history stay on your server.
 
@@ -35,10 +35,11 @@ accounts with us, no ads and no tracking: your library, profiles and watch histo
 
 | Platform | Status | How to get it |
 |---|---|---|
-| **Server**: TrueNAS, Unraid, Docker, Linux, Windows | Coming soon | [Download](https://greynettech.github.io/matinee/download#server) |
+| **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | 0.5.0 beta | [Release 0.5.0 (build 210)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210) · [Download page](https://greynettech.github.io/matinee/download#server) |
 | **Roku** | Beta | Access code **`JHVRZ5C`**: [steps](https://greynettech.github.io/matinee/download#roku) |
-| **Android TV, phones and tablets** | Beta | From your own server: profile menu > Get the Android app. [Steps](https://greynettech.github.io/matinee/download#android) |
+| **Android TV, phones and tablets** | Beta | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
 | **Windows** | Beta | From your own server: profile menu > Get the Windows app. [Steps](https://greynettech.github.io/matinee/download#windows) |
+| **Linux desktop** (Flatpak) | Beta | [Download](https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-0.1.0-x86_64.flatpak) |
 | **Web browser** | Beta | Built into the server: open its address. |
 | iPhone, iPad, Apple TV, Fire TV, smart TVs | Not yet | [Ask for it](https://github.com/GreynetTech/GreynetTech.github.io/issues) |
 
@@ -53,6 +54,8 @@ Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/
 
 ## Features
 
+**[Why Matinee?](https://greynettech.github.io/matinee/why)** — what makes it different from Plex, Emby, Jellyfin and Kodi.
+
 <p align="center"><img src="matinee/shots/web-title.jpg" alt="Title page" width="49%"> <img src="matinee/shots/web-library.jpg" alt="Movies library" width="49%"></p>
 <p align="center"><img src="matinee/shots/roku-welcome.jpg" alt="Roku welcome" width="49%"> <img src="matinee/shots/roku-pair.jpg" alt="Roku pairing code" width="49%"></p>
 
@@ -60,10 +63,15 @@ Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/
 
 - **Who's watching:** a profile for each person, with kids' profiles.
 - **Carry on where you left off** on any screen.
-- **Browse your way:** by library, genre, holiday and mood; search titles and people.
+- **Browse your way:** by library, genre, holiday and mood, plus Trending now and Popular on streaming, with Request on anything you don't have yet.
+- **Search that understands you:** "80s horror", "christmas pixar", "netflix comedies", "like …".
+- **Family filters:** mute swearing per profile, show/warn/hide content themes, household locks.
+- **Offline downloads** on Android phones and tablets, synced back when you're home.
+- **Anime, subbed or dubbed:** each profile picks; Matinee plays the right copy.
+- **Media Integrity:** finds damaged files, clips filed as films and mislabelled episodes.
 - **Set up in the browser:** first-run setup, then every setting under Admin. No config files.
 - **Pair a TV with a code:** no typing passwords on a remote.
-- **Hardware video conversion** with Intel graphics, or on the processor when there are none.
+- **Hardware video conversion** with Intel, AMD or NVIDIA graphics, or on the processor when there are none.
 
 ## Getting help
 

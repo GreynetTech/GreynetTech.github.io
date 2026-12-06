@@ -32,8 +32,14 @@
 <details><summary>The pairing code doesn't work</summary><p>Codes expire after 10 minutes. Close and reopen Matinee on the TV for a new one, and enter it from <b>Pair a TV</b> in your profile menu. Kids' profiles can't pair TVs: use an adult profile.</p></details>
 
 <h2>Playback</h2>
-<details><summary>Videos buffer or stutter</summary><ul><li>Wired network for the server and the TV helps most.</li><li>If the server has Intel graphics, make sure the graphics device is passed to Matinee in your install, so it can convert video quickly.</li><li>Older or smaller TV sticks may need Matinee to convert high-bitrate 4K files; a stronger server handles this better.</li></ul></details>
+<details><summary>Videos buffer or stutter</summary><ul><li>Wired network for the server and the TV helps most.</li><li>If the server has Intel, AMD or NVIDIA graphics, make sure they are passed to Matinee in your install (/dev/dri for Intel and AMD, the NVIDIA runtime for NVIDIA), so it can convert video quickly.</li><li>Older or smaller TV sticks may need Matinee to convert high-bitrate 4K files; a stronger server handles this better.</li></ul></details>
 <details><summary>Subtitles are missing</summary><p>Matinee reads subtitles inside the video file and <code>.srt</code>, <code>.ass</code>, <code>.ssa</code> and <code>.vtt</code> files next to it with the same name, such as <code>Arrival (2016).en.srt</code>. Pick them in the player's options.</p></details>
+
+<h2>Family and profiles</h2>
+<details><summary>Can Matinee mute bad language?</summary><p>Yes. In a profile's settings, <b>Language filter</b> mutes strong words, mild ones too, or also the Lord's name in vain, and <b>Mute only voices</b> keeps the music and effects playing. Kids' profiles start with the full filter. A title page says how many moments are muted.</p></details>
+<details><summary>Can we hide or flag certain subjects?</summary><p>Yes. <b>Content themes</b> let you show, warn about or hide subjects for a profile; a warned title says so on its page and asks before it plays. A household can set defaults and locks that profiles can't loosen.</p></details>
+<details><summary>How do I download something to watch offline?</summary><p>In the Android app on a phone or tablet, open a title and choose <b>Download</b>. Open <b>Downloads</b> from the profile menu to play them, even away from home. If you don't see Download, ask your Matinee admin to turn downloads on for your household.</p></details>
+<details><summary>What can I type in search?</summary><p>Titles and names, and also things like "80s horror", "christmas pixar", "netflix comedies", "under 90 minutes" or "like Night Ferry". Search shows what it understood as chips; press one to take it off.</p></details>
 
 <h2>Library</h2>
 <details><summary>A movie or show has the wrong artwork or details</summary><p>Check the folder name has the title and year, like <code>Arrival (2016)</code>, and that episodes use <code>S01E01</code> numbering. Then rescan from Admin. See <a href="getting-started">Get started</a> for the layout.</p></details>

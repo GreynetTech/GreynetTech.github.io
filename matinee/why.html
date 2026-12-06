@@ -64,8 +64,13 @@
     <div><h3>Featured Presentation, with reasons</h3><p>Every profile gets fresh picks each day, and every pick tells you why: "In season", "Because you watched…", "Part of a collection". Tap "Deal new picks" or "Surprise me" when nothing grabs you.</p></div>
     <div><h3>Holidays, handled</h3><p>When Christmas comes round, a Christmas library and rows of classics and new arrivals appear, then step aside when the season ends. Your household picks which holidays it keeps.</p></div>
     <div><h3>Requests in the same app</h3><p>Search turns up titles you don't have yet, under "Not in the library yet". Request one and it shows up when it arrives. Connect Seerr once, in Admin, and requests are part of Matinee.</p></div>
-    <div><h3>A media check that reads the files</h3><p>Matinee looks inside your files, not only at their names. It finds damaged files, a few-second clip filed as a whole film, and episodes whose file name says one thing while the picture says another. You see what it found and decide what to fix.</p></div>
+    <div><h3>Media Integrity: a check that reads the files</h3><p>Matinee looks inside your files, not only at their names. It finds damaged files, a few-second clip filed as a whole film, and episodes whose file name says one thing while the picture says another. You see what it found and decide what to fix.</p></div>
     <div><h3>Play on TV, from anywhere in the house</h3><p>Pick something on your phone and send it to the living-room TV, then carry on in bed where you left off.</p></div>
+    <div><h3>Filters a family can trust</h3><p>A language filter mutes swearing as it's said, per profile: strong words only, mild ones too, or the Lord's name in vain as well, or only the voices so the music and effects keep playing. Content themes let a household show, warn about or hide whole subjects, and grown-ups set limits that children's profiles can't loosen.</p></div>
+    <div><h3>Search that understands you</h3><p>Type "80s horror", "christmas pixar", "netflix comedies" or "like Night Ferry". Matinee reads genres, holidays, decades, people, studios, streaming services and moods, shows what it understood, and searches what you have and what you could request.</p></div>
+    <div><h3>Something new to watch, even with a small library</h3><p>Home mixes your titles with Trending now, Popular on streaming and More like what you watch. Anything you don't have yet carries a Request button, so a brand-new server has plenty to browse on day one.</p></div>
+    <div><h3>Take it with you</h3><p>The Android app downloads films and episodes for the plane or the car, in the profile's own sound and subtitles. The server can make the next episodes ready overnight, and what you watched offline syncs back when you're home.</p></div>
+    <div><h3>Anime, subbed or dubbed</h3><p>Each profile picks Japanese with subtitles or the English dub. Matinee plays the right one, falls back gracefully when a dub isn't out yet, and can keep both on hand.</p></div>
     <div><h3>Set up once, in the browser</h3><p>First-run setup walks you through it, and every setting lives under Admin: ports, schedules, backups, logs. No config files, no command line after the install.</p></div>
   </div>
 </section>
@@ -77,12 +82,14 @@
     <table>
       <thead><tr><th></th><th class="us">Matinee</th><th>Plex</th><th>Emby</th><th>Jellyfin</th><th>Kodi</th></tr></thead>
       <tbody>
-        <tr><th>What it is</th><td class="us">Server plus its own apps</td><td>Server plus apps, and a streaming service of its own</td><td>Server plus apps</td><td>Server plus apps</td><td>A player for one device; no server</td></tr>
+        <tr><th>What it is</th><td class="us">Server plus its own apps, on Windows, Linux, Docker, TrueNAS and Unraid</td><td>Server plus apps, and a streaming service of its own</td><td>Server plus apps</td><td>Server plus apps</td><td>A player for one device; no server</td></tr>
         <tr><th>Price for your own library</th><td class="us"><span class="y">Free</span> during the beta</td><td>Free at home; watching away from home needs a Plex Pass or Remote Watch Pass<sup>1</sup></td><td>Free core; Emby Premiere unlocks extras<sup>2</sup></td><td><span class="y">Free</span></td><td><span class="y">Free</span></td></tr>
-        <tr><th>Hardware video conversion</th><td class="us"><span class="y">Included</span> (Intel Quick Sync)</td><td>With a Plex Pass</td><td>With Emby Premiere<sup>2</sup></td><td><span class="y">Included</span></td><td>Not applicable: plays on the device</td></tr>
+        <tr><th>Hardware video conversion</th><td class="us"><span class="y">Included</span> (Intel, AMD, NVIDIA)</td><td>With a Plex Pass</td><td>With Emby Premiere<sup>2</sup></td><td><span class="y">Included</span></td><td>Not applicable: plays on the device</td></tr>
         <tr><th>Account with the company</th><td class="us"><span class="y">None</span></td><td>A Plex account is required</td><td>Optional</td><td><span class="y">None</span></td><td><span class="y">None</span></td></tr>
         <tr><th>Home page</th><td class="us">Daily picks per profile, with reasons; holiday seasons; Top 10 for your house</td><td>Recommendations, alongside Plex's own free streaming content</td><td>Library rows</td><td>Library rows</td><td>Depends on the skin and add-ons</td></tr>
         <tr><th>Profiles for a household</th><td class="us">One sign-in, a profile per person, kids' profiles, PINs</td><td>Plex Home users</td><td>A user per person</td><td>A user per person</td><td>Profiles on each device</td></tr>
+        <tr><th>Family filters</th><td class="us">Mutes swearing per profile; content themes to show, warn or hide; household locks</td><td>Rating limits per user</td><td>Rating limits per user</td><td>Rating and tag limits per user</td><td>Profile locks</td></tr>
+        <tr><th>Search</th><td class="us">Understands "80s horror", "netflix christmas", "like…", and searches what you could request too</td><td>Titles, people and Plex's catalogue</td><td>Titles and people</td><td>Titles and people</td><td>Depends on the skin and add-ons</td></tr>
         <tr><th>Requests built in</th><td class="us"><span class="y">Yes</span>, through Seerr</td><td>Watchlist and Discover</td><td>Separate app</td><td>Separate app</td><td>No</td></tr>
         <tr><th>Checks inside your files</th><td class="us"><span class="y">Yes</span>: damaged files, clips, mislabelled episodes</td><td>Not built in</td><td>Not built in</td><td>Not built in</td><td>Not built in</td></tr>
         <tr><th>Source code</th><td class="us">Closed, free to use</td><td>Closed</td><td>Closed</td><td>Open source</td><td>Open source</td></tr>
@@ -95,7 +102,7 @@
   <h2>When another one may suit you better</h2>
   <p class="soft">Matinee is young and does one job. If one of these matters most, the others are good software and worth a look.</p>
   <div class="fair">
-    <div class="card"><h3>You need iPhone, iPad or Apple TV</h3><p>Matinee runs on Roku, Android TV, Android phones, Windows and the web today. Plex, Emby and Jellyfin all have Apple apps.</p></div>
+    <div class="card"><h3>You need iPhone, iPad or Apple TV</h3><p>Matinee runs on Roku, Android TV, Android phones, Windows, Linux and the web today. Plex, Emby and Jellyfin all have Apple apps.</p></div>
     <div class="card"><h3>You want music, photos or audiobooks too</h3><p>Matinee is for movies and shows only. Plex, Emby and Jellyfin handle music and photos; Kodi plays nearly anything.</p></div>
     <div class="card"><h3>You want to watch away from home out of the box</h3><p>Matinee stays inside your network: reaching it from outside is up to you (a VPN, for example). Plex makes remote viewing easy, for a fee.</p></div>
     <div class="card"><h3>You want open source or a plugin scene</h3><p>Jellyfin and Kodi are open source, with large communities and plugins. Matinee is closed source and in beta.</p></div>
