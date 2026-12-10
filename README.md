@@ -68,7 +68,7 @@ Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/
 - **Family filters:** mute swearing per profile (a title plays with no wait while it's checked), show/warn/hide content themes, household locks.
 - **Stories in order:** films and seasons of one story play in story order, with Up next across them.
 - **A card at the end:** when a film or show ends, a full-screen card offers the sequel or spin-off, or something like it.
-- **Requests:** ask for a title you don't have, through Seerr or Booker, Matinee's companion app for requests.
+- **Requests:** ask for a title you don't have. Booker, Matinee's own request manager, finds it, checks it and adds it to your library, all run from Matinee's Admin menu (Seerr works too). Booker is in testing and comes with a later release.
 - **Offline downloads** on Android phones and tablets, synced back when you're home.
 - **Anime, subbed or dubbed:** each profile picks; Matinee plays the right copy.
 - **Even volume and forced subtitles:** quiet films lifted, loud shows lowered; forced subtitles come on by themselves.
