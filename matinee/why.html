@@ -66,7 +66,7 @@
     <div><h3>A card at the end</h3><p>When a film or a show ends, a full-screen card offers what comes next: the sequel or spin-off, or something like it you haven't seen, and says why. Nothing starts by itself.</p></div>
     <div><h3>Filters a family can trust</h3><p>Each profile has a maturity level, from Little kids to Adults. A language filter mutes swearing as it's said: strong words only, mild ones too, or the Lord's name in vain as well, or only the voices so the music and effects keep playing. A title nobody has checked yet still plays straight away: the part you're watching is checked first. Content themes let a household show, warn about or hide whole subjects, and grown-ups set limits that children's profiles can't loosen.</p></div>
     <div><h3>Holidays, handled</h3><p>When Christmas comes round, a Christmas library and rows of classics and new arrivals appear, then step aside when the season ends. Your household picks which holidays it keeps.</p></div>
-    <div><h3>Requests in the same app</h3><p>Search turns up titles you don't have yet, under "Not in the library yet". Request one and it shows up when it arrives; Coming Soon shows where each request stands. Requests go through Seerr, or through Booker, Matinee's companion app for requests. Connect either once, in Admin.</p></div>
+    <div><h3>Requests in the same app</h3><p>Search turns up titles you don't have yet, under "Not in the library yet". Request one and it shows up when it arrives; Coming Soon shows where each request stands. Requests go through Booker, Matinee's own request manager (more below), or through Seerr if you already use it. Either is set up once, in Admin.</p></div>
     <div><h3>Media Integrity: a check that reads the files</h3><p>Matinee looks inside your files, not only at their names. It finds damaged files, a few-second clip filed as a whole film, and episodes whose file name says one thing while the picture says another. You see what it found and decide what to fix.</p></div>
     <div><h3>Play on TV, from anywhere in the house</h3><p>Pick something on your phone and send it to the living-room TV, then carry on in bed where you left off.</p></div>
     <div><h3>Search that understands you</h3><p>Type "80s horror", "christmas pixar", "netflix comedies" or "like Night Ferry". Matinee reads genres, holidays, decades, people, studios, streaming services and moods, shows what it understood, and searches what you have and what you could request.</p></div>
@@ -76,6 +76,18 @@
     <div><h3>Help on every page</h3><p>Every page has a Tutorial button that opens that page's guide, with pictures in the look you're using. On a TV, the same tutorials are under Help in the menu.</p></div>
     <div><h3>Set up once, in the browser</h3><p>First-run setup walks you through it, and every setting lives under Admin: ports, schedules, backups, logs. No config files, no command line after the install.</p></div>
   </div>
+</section>
+
+<section class="band">
+  <h2>Booker: requests, handled</h2>
+  <p class="soft">Booker is Matinee's own request manager. It runs beside your Matinee server and pairs with it once; from then on it lives in Matinee's Admin menu, so there's no separate app to learn. It takes the place of the handful of request and library apps other servers lean on. Already use Seerr? Matinee works with that instead.</p>
+  <div class="diff">
+    <div><h3>Ask, and it arrives</h3><p>Anyone in the house can request a film, a show, or only the seasons they want. You approve requests, or let a household's go straight through. Booker finds the title, fetches it through your own download client and adds it to the library, and Coming Soon shows how far each request has got.</p></div>
+    <div><h3>Checked before it's shelved</h3><p>Booker measures every file before it goes in, so a copy that is too short or not the quality it claims is turned away. It names what it keeps and puts it in the right folder, so the library stays tidy without you touching it.</p></div>
+    <div><h3>Keeps the library whole</h3><p>Booker looks for missing episodes, new episodes of the shows you follow, and better copies, at a pace you choose, from Gentle to Relentless. A size limit stops any one film from filling your disk, and a film that has gone missing from disk is noticed and fetched again.</p></div>
+    <div><h3>Run from Admin</h3><p>Approvals, requests, what's being fetched, a history of what happened and why, backups and settings: each is a page under Booker in Admin, with its own tutorial.</p></div>
+  </div>
+  <p class="soft">Booker is in testing and isn't in the downloads yet. It comes with a later release.</p>
 </section>
 
 <section class="band">
@@ -102,7 +114,7 @@
         <tr><th>Profiles for a household</th><td class="us">One sign-in, a profile per person, kids' profiles with maturity levels, PINs</td><td>Plex Home users</td><td>A user per person</td><td>A user per person</td><td>Profiles on each device</td></tr>
         <tr><th>Family filters</th><td class="us">Mutes swearing per profile, with no wait to play; content themes to show, warn or hide; household locks</td><td>Rating limits per user</td><td>Rating limits per user</td><td>Rating and tag limits per user</td><td>Profile locks</td></tr>
         <tr><th>Search</th><td class="us">Understands "80s horror", "netflix christmas", "like…", and searches what you could request too</td><td>Titles, people and Plex's catalogue</td><td>Titles and people</td><td>Titles and people</td><td>Depends on the skin and add-ons</td></tr>
-        <tr><th>Requests built in</th><td class="us"><span class="y">Yes</span>, through Seerr or Booker</td><td>Watchlist and Discover</td><td>Separate app</td><td>Separate app</td><td>No</td></tr>
+        <tr><th>Requests built in</th><td class="us"><span class="y">Yes</span>, with Booker (or Seerr)</td><td>Watchlist and Discover</td><td>Separate app</td><td>Separate app</td><td>No</td></tr>
         <tr><th>Checks inside your files</th><td class="us"><span class="y">Yes</span>: damaged files, clips, mislabelled episodes</td><td>Not built in</td><td>Not built in</td><td>Not built in</td><td>Not built in</td></tr>
         <tr><th>Source code</th><td class="us">Closed, free to use</td><td>Closed</td><td>Closed</td><td>Open source</td><td>Open source</td></tr>
       </tbody>
