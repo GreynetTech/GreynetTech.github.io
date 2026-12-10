@@ -35,9 +35,9 @@ accounts with us, no ads and no tracking: your library, profiles and watch histo
 
 | Platform | Status | How to get it |
 |---|---|---|
-| **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | 0.5.0 beta | [Release 0.5.0 (build 210)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210) · [Download page](https://greynettech.github.io/matinee/download#server) |
-| **Roku** | Beta | Access code **`JHVRZ5C`**: [steps](https://greynettech.github.io/matinee/download#roku) |
-| **Android TV, phones and tablets** | Beta | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
+| **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | 0.5.0 beta is the newest download; 1.0 isn't packaged yet | [Release 0.5.0 (build 210)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210) · [Download page](https://greynettech.github.io/matinee/download#server) |
+| **Roku** | Beta (app 0.8.6 with the current server) | Access code **`JHVRZ5C`**: [steps](https://greynettech.github.io/matinee/download#roku) |
+| **Android TV, phones and tablets** | Beta (0.24 with the current server) | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
 | **Windows** | Beta | From your own server: profile menu > Get the Windows app. [Steps](https://greynettech.github.io/matinee/download#windows) |
 | **Linux desktop** (Flatpak) | Beta | [Download](https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-0.1.0-x86_64.flatpak) |
 | **Web browser** | Beta | Built into the server: open its address. |
@@ -61,13 +61,19 @@ Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/
 
 <sub>Screenshots use a made-up demo library.</sub>
 
-- **Who's watching:** a profile for each person, with kids' profiles.
+- **Who's watching:** a profile for each person, with kids' profiles, maturity levels and PINs.
 - **Carry on where you left off** on any screen.
 - **Browse your way:** by library, genre, holiday and mood, plus Trending now and Popular on streaming, with Request on anything you don't have yet.
 - **Search that understands you:** "80s horror", "christmas pixar", "netflix comedies", "like …".
-- **Family filters:** mute swearing per profile, show/warn/hide content themes, household locks.
+- **Family filters:** mute swearing per profile (a title plays with no wait while it's checked), show/warn/hide content themes, household locks.
+- **Stories in order:** films and seasons of one story play in story order, with Up next across them.
+- **A card at the end:** when a film or show ends, a full-screen card offers the sequel or spin-off, or something like it.
+- **Requests:** ask for a title you don't have, through Seerr or Booker, Matinee's companion app for requests.
 - **Offline downloads** on Android phones and tablets, synced back when you're home.
 - **Anime, subbed or dubbed:** each profile picks; Matinee plays the right copy.
+- **Even volume and forced subtitles:** quiet films lifted, loud shows lowered; forced subtitles come on by themselves.
+- **Two looks:** a new look and the classic one, chosen per profile.
+- **Tutorials on every page,** with pictures in the look you use, and under Help on the TV.
 - **Media Integrity:** finds damaged files, clips filed as films and mislabelled episodes.
 - **Set up in the browser:** first-run setup, then every setting under Admin. No config files.
 - **Pair a TV with a code:** no typing passwords on a remote.
