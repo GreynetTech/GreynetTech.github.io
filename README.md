@@ -36,11 +36,11 @@ profiles and history stay on your server.
 
 | Platform | Status | How to get it |
 |---|---|---|
-| **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | 0.5.0 beta is the newest download; 1.0 isn't packaged yet | [Release 0.5.0 (build 210)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210) · [Download page](https://greynettech.github.io/matinee/download#server) |
+| **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | The 1.0 preview (build 279) is the newest download | [1.0 preview (build 279)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v1.0.0-preview-build279) · [Download page](https://greynettech.github.io/matinee/download#server) |
 | **Roku** | Beta (app 0.8.6 with the current server) | Access code **`JHVRZ5C`**: [steps](https://greynettech.github.io/matinee/download#roku) |
 | **Android TV, phones and tablets** | Beta (0.26 with the current server) | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
 | **Windows** | Beta | From your own server: profile menu > Get the Windows app. [Steps](https://greynettech.github.io/matinee/download#windows) |
-| **Linux desktop** (Flatpak) | Beta | [Download](https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-0.1.0-x86_64.flatpak) |
+| **Linux desktop** (Flatpak) | Beta | [Download](https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v1.0.0-preview-build279/Matinee-0.1.0-x86_64.flatpak) |
 | **Web browser** | Beta | Built into the server: open its address. |
 | iPhone, iPad, Apple TV, Fire TV, smart TVs | Not yet | [Ask for it](https://github.com/GreynetTech/GreynetTech.github.io/issues) |
 
