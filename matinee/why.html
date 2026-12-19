@@ -38,6 +38,8 @@
 @media (max-width:820px){.fair{grid-template-columns:1fr}}
 .sources{font-size:13.5px;color:var(--soft)}
 .sources a{color:var(--soft)}
+.gallery.listen{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.29fr);align-items:start}
+@media (max-width:800px){.gallery.listen{grid-template-columns:1fr}.gallery.listen .tall{max-width:240px}}
 </style>
 </head>
 <body>
@@ -78,6 +80,28 @@
   </div>
 </section>
 
+<section class="band" id="listen">
+  <h2>Listen: your music, in a mode of its own</h2>
+  <!-- Sing to Him, sing psalms to Him; Talk of all His wondrous works! (Psalm 105:2) -->
+  <p class="soft">Matinee plays your music too. A Watch / Listen switch sits beside your profile picture, and Listen has its own Home, albums, artists, playlists, search and history. Nothing of it shows up in Watch, and no film turns up in Listen. Listen works in any web browser and in the Android app on phones and tablets today. It isn't on the Roku, Android TV or Windows apps yet; it's coming to them.</p>
+  <div class="diff">
+    <div><h3>Your files, read as they are</h3><p>Point Matinee at your music folder, in any layout, even one big flat folder. Artists, albums and covers come from the files' own tags. Matinee only reads the folder: it never renames, moves, re-tags or deletes a music file.</p></div>
+    <div><h3>The best copy plays</h3><p>Have an album as FLAC and as MP3? It's one album, and the lossless copy plays. Matinee sends the file itself, untouched, and tells you what it is: "FLAC 24/96, the original file, untouched".</p></div>
+    <div><h3>Tidy without the tidying</h3><p>Tracks with no album are gathered per artist, so the wall doesn't fill with one-track albums. Russian tags saved in an old Windows encoding show in Cyrillic, not as garbled letters.</p></div>
+    <div><h3>A player you already know</h3><p>A queue with Play next and Add to queue, Repeat, Shuffle, and Like and Dislike on every track. Dislike can hide a track or a whole artist, for you alone. Now playing says when the album ends, by the clock, and the music carries on while you browse.</p></div>
+    <div><h3>Playlists, old and new</h3><p>Make your own, with a picture or a mosaic of covers. Playlists kept as CSV files, like the ones exported from YouTube, are brought in with their songs in order; a song you don't have yet stays listed and plays once its file turns up.</p></div>
+    <div><h3>Names from the sound itself</h3><p>An admin can turn on Identify by sound, with an AcoustID key of their own (free for non-commercial use). Matinee makes a short fingerprint of each track on your server and sends only that, never the file, to put names, albums and covers right. Your files are never rewritten, and an album that's already tagged is kept whole.</p></div>
+    <div><h3>On a phone, with the screen off</h3><p>In the Android app, music keeps playing with the screen off, with a player on the lock screen and in the notifications. Each profile picks the extra buttons it shows there.</p></div>
+    <div><h3>Grown-ups first</h3><p>An admin chooses who sees Listen: the whole house, or only the profiles they tick. Kids' profiles stay out until an admin lets them in: few music files say whether a song is explicit, so Matinee can't yet keep those songs from a child.</p></div>
+  </div>
+  <div class="gallery listen">
+    <figure class="shot"><img src="shots/listen-home.jpg?v=8" width="1277" height="719" alt="Listen's Home: a greeting, Jump back in with pinned and recently played albums and a playlist, Recently added below, and the player bar along the foot" loading="lazy"><figcaption>Listen's Home: what you played last, what's new and your playlists.</figcaption></figure>
+    <figure class="shot"><img src="shots/listen-now.jpg?v=8" width="1277" height="719" alt="Now playing: the album's cover, the track, its format with the words The original file, untouched, Like and Dislike, the time the queue ends, and Up next beside it" loading="lazy"><figcaption>Now playing, with Up next and the time the queue ends.</figcaption></figure>
+    <figure class="shot tall"><img src="shots/listen-phone.jpg?v=8" width="415" height="805" alt="Now playing on a phone, with the time the album ends" loading="lazy"><figcaption>On a phone.</figcaption></figure>
+  </div>
+  <p class="soft">Listen isn't in the 0.5.0 download: like the other newest features on this site, it comes with a later release.</p>
+</section>
+
 <section class="band">
   <h2>Booker: requests, handled</h2>
   <p class="soft">Booker is Matinee's own request manager. It runs beside your Matinee server and pairs with it once; from then on it lives in Matinee's Admin menu, so there's no separate app to learn. It takes the place of the handful of request and library apps other servers lean on. Already use Seerr? Matinee works with that instead.</p>
@@ -115,6 +139,7 @@
         <tr><th>Family filters</th><td class="us">Mutes swearing per profile, with no wait to play; content themes to show, warn or hide; household locks</td><td>Rating limits per user</td><td>Rating limits per user</td><td>Rating and tag limits per user</td><td>Profile locks</td></tr>
         <tr><th>Search</th><td class="us">Understands "80s horror", "netflix christmas", "like…", and searches what you could request too</td><td>Titles, people and Plex's catalogue</td><td>Titles and people</td><td>Titles and people</td><td>Depends on the skin and add-ons</td></tr>
         <tr><th>Requests built in</th><td class="us"><span class="y">Yes</span>, with Booker (or Seerr)</td><td>Watchlist and Discover</td><td>Separate app</td><td>Separate app</td><td>No</td></tr>
+        <tr><th>Music</th><td class="us"><span class="y">Yes</span>, in Listen: on the web and Android phones and tablets now, the TV apps later</td><td>Music libraries, and a music app of its own</td><td>Music libraries</td><td>Music libraries</td><td>Plays music on the device</td></tr>
         <tr><th>Checks inside your files</th><td class="us"><span class="y">Yes</span>: damaged files, clips, mislabelled episodes</td><td>Not built in</td><td>Not built in</td><td>Not built in</td><td>Not built in</td></tr>
         <tr><th>Source code</th><td class="us">Closed, free to use</td><td>Closed</td><td>Closed</td><td>Open source</td><td>Open source</td></tr>
       </tbody>
@@ -127,7 +152,7 @@
   <p class="soft">Matinee is young and does one job. If one of these matters most, the others are good software and worth a look.</p>
   <div class="fair">
     <div class="card"><h3>You need iPhone, iPad or Apple TV</h3><p>Matinee runs on Roku, Android TV, Android phones, Windows, Linux and the web today. Plex, Emby and Jellyfin all have Apple apps.</p></div>
-    <div class="card"><h3>You want music, photos or audiobooks today</h3><p>Music is coming soon to Matinee. Until then it's for movies and shows: Plex, Emby and Jellyfin handle music and photos today, and Kodi plays nearly anything.</p></div>
+    <div class="card"><h3>You want photos, audiobooks, or music on the TV</h3><p>Matinee's music, Listen, is on the web and Android phones and tablets today, not yet on its TV apps, and Matinee doesn't do photos or audiobooks. Plex, Emby and Jellyfin handle music and photos today, on their TV apps too, and Kodi plays nearly anything.</p></div>
     <div class="card"><h3>You want to watch away from home out of the box</h3><p>Matinee stays inside your network: reaching it from outside is up to you (a VPN, for example). Plex makes remote viewing easy, for a fee.</p></div>
     <div class="card"><h3>You want open source or a plugin scene</h3><p>Jellyfin and Kodi are open source, with large communities and plugins. Matinee is closed source and in beta.</p></div>
   </div>

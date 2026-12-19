@@ -16,8 +16,9 @@
 ---
 
 Matinee is a media server you run yourself, with apps for Roku, Android TV, Android phones, Windows, Linux and any web
-browser. It reads your own Movies, TV Shows and Anime folders and plays them anywhere in your home. There are no
-accounts with us, no ads and no tracking: your library, profiles and watch history stay on your server.
+browser. It reads your own Movies, TV Shows and Anime folders and plays them anywhere in your home, and Listen does
+the same for your music on the web and Android. There are no accounts with us, no ads and no tracking: your library,
+profiles and history stay on your server.
 
 > [!NOTE]
 > Matinee is in beta. This repository holds the public website and is the place to report problems. The app code
@@ -37,7 +38,7 @@ accounts with us, no ads and no tracking: your library, profiles and watch histo
 |---|---|---|
 | **Server**: Windows, Ubuntu/Debian (.deb), Flatpak, Docker, TrueNAS, Unraid; ARM64 (experimental) | 0.5.0 beta is the newest download; 1.0 isn't packaged yet | [Release 0.5.0 (build 210)](https://github.com/GreynetTech/GreynetTech.github.io/releases/tag/v0.5.0-build210) · [Download page](https://greynettech.github.io/matinee/download#server) |
 | **Roku** | Beta (app 0.8.6 with the current server) | Access code **`JHVRZ5C`**: [steps](https://greynettech.github.io/matinee/download#roku) |
-| **Android TV, phones and tablets** | Beta (0.24 with the current server) | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
+| **Android TV, phones and tablets** | Beta (0.26 with the current server) | From your own server: profile menu > Get the Android app. Phones and tablets can download for offline viewing. [Steps](https://greynettech.github.io/matinee/download#android) |
 | **Windows** | Beta | From your own server: profile menu > Get the Windows app. [Steps](https://greynettech.github.io/matinee/download#windows) |
 | **Linux desktop** (Flatpak) | Beta | [Download](https://github.com/GreynetTech/GreynetTech.github.io/releases/download/v0.5.0-build210/Matinee-0.1.0-x86_64.flatpak) |
 | **Web browser** | Beta | Built into the server: open its address. |
@@ -70,6 +71,7 @@ Needs Roku OS 15.1 or newer. [Full steps](https://greynettech.github.io/matinee/
 - **A card at the end:** when a film or show ends, a full-screen card offers the sequel or spin-off, or something like it.
 - **Requests:** ask for a title you don't have. Booker, Matinee's own request manager, finds it, checks it and adds it to your library, all run from Matinee's Admin menu (Seerr works too). Booker is in testing and comes with a later release.
 - **Offline downloads** on Android phones and tablets, synced back when you're home.
+- **Listen, for music:** a Watch / Listen switch opens your albums, artists and playlists, with a player that has a queue, Like and Dislike, and the lossless copy first. Read from your music's own tags; files are never changed. On the web and Android phones and tablets (music plays on with the screen off), with the TV and Windows apps to follow.
 - **Anime, subbed or dubbed:** each profile picks; Matinee plays the right copy.
 - **Even volume and forced subtitles:** quiet films lifted, loud shows lowered; forced subtitles come on by themselves.
 - **Two looks:** a new look and the classic one, chosen per profile.
