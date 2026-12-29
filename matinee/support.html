@@ -8,6 +8,10 @@
 #matinee-public .mt a{color:inherit;text-decoration:underline;text-underline-offset:4px}
 #matinee-public .mt a.more{color:var(--gold);display:inline-flex;align-items:center;gap:6px;margin:10px 14px 10px 0;font-weight:600}
 #matinee-public .mt a.action{display:inline-flex;text-decoration:none;align-items:center;gap:8px}
+#matinee-public #iphone-setup{margin:16px 0;line-height:1.55}
+#matinee-public #iphone-setup summary{cursor:pointer;color:var(--gold);font-weight:700;padding:10px 0}
+#matinee-public #iphone-setup ol{padding-left:1.4em;margin:8px 0}
+#matinee-public #iphone-setup li{margin:10px 0}
 #matinee-public .mt .ftFoot a{color:inherit}#matinee-public .mt a:focus-visible{outline:2px solid #ffc55c;outline-offset:4px}
 #matinee-public .mt .base a{font-size:13px}#matinee-public .mt .base .ic{flex:none}
 </style></head><body><noscript>Enable JavaScript to explore Matinee. <a style="color:white" href="https://github.com/GreynetTech/GreynetTech.github.io/releases">All downloads</a></noscript><div id="matinee-public">
@@ -670,7 +674,15 @@ const [name,format,copy]=platformInfo[j]
 const dest=j===0?'windows':platforms[j][0]
 const direct=builds(dest)
 const older=(j===1||j===2)&&!direct?'<p>Build 1501 is not yet available for this platform. The previous preview does not include Booker or Read.</p>'+external(oldRelease,j===1?'Build 279 Linux packages':'Build 279 container and templates'):j===3?external('https://my.roku.com/account/add?channel=JHVRZ5C','Add the Roku beta')+external(github+'/releases/download/v1.0.0-preview-build279/Matinee-0.1.0-x86_64.flatpak','Linux desktop app 0.1.0'):''
-const card=panel(name,`<p>${format}</p><div class="actions">${direct}</div>${older}${j===3?'<p>Roku beta code <strong>JHVRZ5C</strong>. Beta slots and expiry limits apply. Apple clients remain in private testing.</p>':''}${row('setup','Setup instructions')}`)
+const iphoneGuide=j!==3?'':`<details id="iphone-setup"><summary>iPhone alpha setup for invited testers</summary>
+<p>You need iOS 17 or later, a Windows PC and access to a participating server. The alpha is distributed privately.</p>
+<ol>
+<li>Sign in to the server with an adult profile. Open the profile menu and select <strong>Get the iPhone app</strong>. Save the .ipa file. If the option is missing, contact the server owner.</li>
+<li>For a child’s phone, download on the adult’s device and transfer just the .ipa file to Files on the iPhone. Keep passwords and verification codes private.</li>
+<li>Follow the <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows">AltStore Classic Windows guide</a>. Connect the iPhone, trust only your own developer profile and review the Developer Mode warning before enabling it.</li>
+<li>With AltServer running on the PC, open AltStore on the phone. In <strong>My Apps</strong>, tap <strong>+</strong> and select the .ipa in Files.</li>
+</ol><p>With a free Apple Account, <a href="https://faq.altstore.io/altstore-classic/your-altstore">refresh both apps</a> before seven days pass.</p></details>`
+const card=panel(name,`<p>${format}</p><div class="actions">${direct}</div>${older}${j===3?'<p>Roku beta code <strong>JHVRZ5C</strong>. Beta slots and expiry limits apply. Apple clients remain in private testing.</p>':''}${iphoneGuide}${row('setup','Setup instructions')}`)
 return intro('Server beta · Build 1501','Downloads','Install the server where your media lives. Back up the data folder and keep media in separate folders before upgrading.')+tabs(platforms,page)+split(card,`<h2>Before you start</h2><p>${copy}</p>${j===0?notice('Older Windows installers',warn):''}${external(publicRelease,'Release files and checksums')}${row('notes','Patch notes','0.5.1 · Build 1501')}${row('issues','Known issues')}`)
 }
 if(page==='setup'){
@@ -698,7 +710,7 @@ function save(id){}
 const indexRoutes={index:"home",features:"features",why:"compare",download:"downloads",notes:"notes",support:"support"}
 const file=(location.pathname.split("/").pop()||"index").replace(/\.html$/,"")
 const initial=indexRoutes[file]||"home"
-const legacy={server:"downloads",roku:"apps",android:"apps",windows:"apps",web:"apps",demo:"watch"}
+const legacy={server:"downloads",roku:"apps",android:"apps",iphone:"apps",windows:"apps",web:"apps",demo:"watch"}
 function loadRoute(){
   const hash=location.hash.slice(1)
   const dest=(file==="download"&&hash==="linux")?"linux":(legacy[hash]||hash)
@@ -707,6 +719,10 @@ function loadRoute(){
   if(platforms.some(x=>x[0]===page))states[0].platform=page
   render(0)
   scrollTo(0,0)
+  if(hash==="iphone"){
+    const guide=document.getElementById("iphone-setup")
+    if(guide){guide.open=true;guide.scrollIntoView({block:"center"})}
+  }
 }
 function render(id){
 const app=apps[id],{page,platform,peer}=states[id]
