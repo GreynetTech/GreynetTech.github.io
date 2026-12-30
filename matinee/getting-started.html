@@ -1,79 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get started · Matinee</title>
-<meta name="description" content="Set up your Matinee server, add your media and connect your screens.">
-<link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="site.css?v=7">
-<!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
+<meta name="robots" content="noindex, noarchive, nosnippet">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" href="data:,">
+<title>Coming Soon</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#0b1016 radial-gradient(ellipse at 50% 47%,#1e2530 0%,#101620 43%,#080c12 83%);color:#f7ecd6}
+main{text-align:center;padding:1rem}
+h1{font:400 clamp(2.1rem,9vw,5.75rem)/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.035em;margin:0}
+svg{display:block;width:clamp(7rem,25vw,12rem);height:auto;margin:0 auto clamp(1rem,3vw,1.75rem);color:#f2bd63}
+</style>
 </head>
 <body>
-<header>
-  <a class="brand" href="./"><img src="mark.png" alt="">MATINEE</a>
-  <nav><a href="why">Why Matinee</a><a href="download">Download</a><a href="getting-started" aria-current="page">Get started</a><a href="help">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
-</header>
-<main class="doc">
-<h1>Get started</h1>
-<p class="lead">From a fresh install to watching on the TV, in about ten minutes.</p>
-<!-- Commit your works to the LORD, And your thoughts will be established. (Proverbs 16:3) -->
-
-<h2>1. Lay out your media</h2>
-<p>Matinee reads ordinary folders. Keep each kind of media in its own folder, with one folder per movie or show:</p>
-<table>
-  <tr><th>Folder</th><th>Example</th></tr>
-  <tr><td>Movies</td><td><code>Movies/Arrival (2016)/Arrival (2016).mkv</code></td></tr>
-  <tr><td>TV Shows</td><td><code>TV Shows/Firefly (2002)/Season 01/Firefly S01E01.mkv</code></td></tr>
-  <tr><td>Anime</td><td><code>Anime/Starlit Rail (2022)/Season 01/Starlit Rail S01E01.mkv</code></td></tr>
-  <tr><td>Music</td><td><code>Music/Halden Row/Salt and Cedar (2019)/04 Harbor Lights at Four.flac</code></td></tr>
-</table>
-<p>The year in brackets and the <code>S01E01</code> episode numbers help Matinee find the right artwork and details. Subtitle files with the same name as the video (such as <code>Arrival (2016).en.srt</code>) are picked up as well. Music is read from the files' own tags, so any layout works there, even one flat folder; an admin adds it after setup, under Admin &gt; Libraries.</p>
-
-<figure class="shot" style="margin:22px 0"><img src="shots/web-library.jpg?v=7" width="1408" height="715" alt="A Movies library in Matinee" loading="lazy"><figcaption>Folders laid out this way become a library like this.</figcaption></figure>
-
-<h2>2. Install the server</h2>
-<p>Pick your system on the <a href="download#server">Download</a> page. Every install sets up the same four things, once:</p>
-<ul>
-  <li><b>A data folder</b> for Matinee's database, artwork and backups. Keep it on storage that is backed up.</li>
-  <li><b>Your media folders.</b> Matinee changes nothing in them unless you ask it to.</li>
-  <li><b>Graphics</b> (optional): Intel, AMD or NVIDIA graphics make video conversion faster. Without them, Matinee uses the processor.</li>
-  <li><b>The network port</b>, 8097 unless you change it.</li>
-</ul>
-<p>Everything else is set inside Matinee, so you never have to edit a config file.</p>
-
-<h2>3. Run first-run setup</h2>
-<ol class="steps">
-  <li>In a browser, open <code>http://&lt;your server&gt;:8097</code>, for example <code>http://192.168.1.20:8097</code>.</li>
-  <li><b>Set up your Matinee server</b> walks you through naming the server, checking its hardware, choosing your media folders, picking metadata options and connections.</li>
-  <li>Last, create the <b>admin sign-in</b>. This is your household's account; keep the password somewhere safe.</li>
-  <li>Matinee scans your folders. Large libraries take a while the first time; you can browse as titles appear.</li>
-</ol>
-
-<h2>4. Add profiles</h2>
-<p>Open your profile menu, then <b>Manage profiles</b>, and add one for each person. Kids' profiles only show titles that suit them and can't change settings or pair devices.</p>
-
-<h2>5. Connect your screens</h2>
-<ul>
-  <li><b>Roku:</b> add the beta with its access code, enter the server address, then pair the TV. <a href="download#roku">Roku steps</a></li>
-  <li><b>Android TV and phones:</b> download the app from your server's profile menu. <a href="download#android">Android steps</a></li>
-  <li><b>Windows:</b> download the app from your server's profile menu. <a href="download#windows">Windows steps</a></li>
-  <li><b>Any browser:</b> just open the server's address.</li>
-</ul>
-<p>To pair a TV, open Matinee on the TV and note the code it shows. On your phone or computer open your profile menu, then <b>Pair a TV</b>, enter the code and choose one profile or "Who's watching?". To see or remove paired screens later, use <b>Devices</b> in the same menu.</p>
-
-<div data-demos="pair" style="margin:24px 0"></div>
-
-<h2>6. Look after it</h2>
-<ul>
-  <li><b>Admin &gt; General</b> holds the time zone, ports, scan and overnight schedules, backups, logs and sign-in protection.</li>
-  <li>Back up the data folder. Matinee also keeps its own backups there; copy them somewhere else now and then.</li>
-  <li>Watching from outside your home needs remote access you set up yourself (such as a VPN). Matinee doesn't open anything to the internet on its own.</li>
-</ul>
-<p>Stuck? See <a href="help">Help</a>.</p>
+<main>
+<svg aria-hidden="true" viewBox="0 0 200 24" fill="currentColor">
+<path d="M100 0Q101 11 112 12Q101 13 100 24Q99 13 88 12Q99 11 100 0Z"/>
+<path d="M0 12H76M124 12H200" stroke="currentColor" opacity=".65"/>
+</svg>
+<h1>Coming Soon</h1>
 </main>
-<footer>Matinee · <a href="why">Why Matinee</a> · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
-<script src="site.js?v=7"></script>
-<script src="demo.js?v=8"></script>
 </body>
 </html>

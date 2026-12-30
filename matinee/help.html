@@ -1,64 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help · Matinee</title>
-<meta name="description" content="Common questions, fixes and where to get support for Matinee.">
-<link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="site.css?v=7">
-<!-- Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. -->
+<meta name="robots" content="noindex, noarchive, nosnippet">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" href="data:,">
+<title>Coming Soon</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#0b1016 radial-gradient(ellipse at 50% 47%,#1e2530 0%,#101620 43%,#080c12 83%);color:#f7ecd6}
+main{text-align:center;padding:1rem}
+h1{font:400 clamp(2.1rem,9vw,5.75rem)/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.035em;margin:0}
+svg{display:block;width:clamp(7rem,25vw,12rem);height:auto;margin:0 auto clamp(1rem,3vw,1.75rem);color:#f2bd63}
+</style>
 </head>
 <body>
-<header>
-  <a class="brand" href="./"><img src="mark.png" alt="">MATINEE</a>
-  <nav><a href="why">Why Matinee</a><a href="download">Download</a><a href="getting-started">Get started</a><a href="help" aria-current="page">Help</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
-</header>
-<main class="doc">
-<h1>Help</h1>
-<p class="lead">Common questions first, then where to ask.</p>
-<!-- Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you. (Matthew 7:7) -->
-
-<h2>About Matinee</h2>
-<details><summary>Does Matinee cost anything?</summary><p>No. Matinee is free while it is in beta.</p></details>
-<details><summary>Do I need an account with you?</summary><p>No. Your sign-in lives on your own server, and we never see it. See the <a href="privacy">Privacy Policy</a>.</p></details>
-<details><summary>Does Matinee come with movies, shows or music?</summary><p>No. Matinee plays media you already have, from your own folders. You are responsible for what you put on your server; see the <a href="terms">Terms of Use</a>.</p></details>
-<details><summary>Which devices does it work on?</summary><p>Roku (beta), Android TV, Android phones and tablets, Windows, and any modern web browser. See <a href="download">Download</a>.</p></details>
-
-<h2>Roku</h2>
-<details><summary>The access code isn't accepted</summary><p>Make sure you're signed in at my.roku.com with the same Roku account as the TV, and type the code exactly: <code>JHVRZ5C</code>. If Roku says the beta is full or has ended, <a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">open an issue</a> and we'll post a new code on the <a href="download#roku">Download</a> page.</p></details>
-<details><summary>I added it, but Matinee isn't on the TV</summary><p>On the Roku go to Settings &gt; System &gt; Software update &gt; Check now, then look at the end of your Home screen apps. Otherwise the Roku adds it by itself within a day.</p></details>
-<details><summary>The TV can't reach my server</summary><ul><li>Check the address includes <code>http://</code> and the port, for example <code>http://192.168.1.20:8097</code>.</li><li>Open the same address in a browser on your phone on the same Wi-Fi. If that fails too, the server isn't running or the port is different.</li><li>To change the address later, press <b>✱</b> on the pairing screen.</li></ul></details>
-<details><summary>The pairing code doesn't work</summary><p>Codes expire after 10 minutes. Close and reopen Matinee on the TV for a new one, and enter it from <b>Pair a TV</b> in your profile menu. Kids' profiles can't pair TVs: use an adult profile.</p></details>
-
-<h2>Playback</h2>
-<details><summary>Videos buffer or stutter</summary><ul><li>Wired network for the server and the TV helps most.</li><li>If the server has Intel, AMD or NVIDIA graphics, make sure they are passed to Matinee in your install (/dev/dri for Intel and AMD, the NVIDIA runtime for NVIDIA), so it can convert video quickly.</li><li>Older or smaller TV sticks may need Matinee to convert high-bitrate 4K files; a stronger server handles this better.</li></ul></details>
-<details><summary>Subtitles are missing</summary><p>Matinee reads subtitles inside the video file and <code>.srt</code>, <code>.ass</code>, <code>.ssa</code> and <code>.vtt</code> files next to it with the same name, such as <code>Arrival (2016).en.srt</code>. Pick them in the player's options.</p></details>
-
-<h2>Family and profiles</h2>
-<details><summary>Can Matinee mute bad language?</summary><p>Yes. In a profile's settings, <b>Language filter</b> mutes strong words, mild ones too, or also the Lord's name in vain, and <b>Mute only voices</b> keeps the music and effects playing. Kids' profiles start with the full filter. A title page says how many moments are muted.</p></details>
-<details><summary>Can we hide or flag certain subjects?</summary><p>Yes. <b>Content themes</b> let you show, warn about or hide subjects for a profile; a warned title says so on its page and asks before it plays. A household can set defaults and locks that profiles can't loosen.</p></details>
-<details><summary>How do I download something to watch offline?</summary><p>In the Android app on a phone or tablet, open a title and choose <b>Download</b>. Open <b>Downloads</b> from the profile menu to play them, even away from home. If you don't see Download, ask your Matinee admin to turn downloads on for your household.</p></details>
-<details><summary>What can I type in search?</summary><p>Titles and names, and also things like "80s horror", "christmas pixar", "netflix comedies", "under 90 minutes" or "like Night Ferry". Search shows what it understood as chips; press one to take it off.</p></details>
-
-<h2>Music (Listen)</h2>
-<details><summary>How do I add my music?</summary><p>An admin opens Admin &gt; Libraries and adds the music folder in the <b>Music</b> box. Any layout works, even one flat folder: names, albums and covers come from the files' own tags. Matinee starts reading at once, and it only reads: it never changes, moves or deletes a music file.</p></details>
-<details><summary>I don't see Listen</summary><ul><li>The Watch / Listen switch shows once the server has music, and only for the profiles an admin lets see it, under <b>Who sees Listen</b> in the same Music box. Kids' profiles see it only when an admin lets them in.</li><li>Listen isn't on Roku, Android TV or the Windows app yet. Use a web browser, or the Android app on a phone or tablet.</li></ul></details>
-<details><summary>Can I bring in playlists I already have?</summary><p>Yes, if they're CSV files, like the ones exported from YouTube. Put them in the music folder, then in the Music box choose <b>Look for playlists</b>, pick whose playlists they go into and choose <b>Bring them in</b>. Songs you don't have stay listed, greyed, and play once the file turns up.</p></details>
-
-<h2>Library</h2>
-<details><summary>A movie or show has the wrong artwork or details</summary><p>Check the folder name has the title and year, like <code>Arrival (2016)</code>, and that episodes use <code>S01E01</code> numbering. Then rescan from Admin. See <a href="getting-started">Get started</a> for the layout.</p></details>
-<details><summary>New files don't appear</summary><p>Matinee scans on a schedule you set under Admin &gt; General. Start a scan by hand from Admin to see them straight away.</p></details>
-
-<h2>Server</h2>
-<details><summary>I changed the port and now can't connect</summary><p>The new port is used after Admin &gt; General &gt; <b>Restart server</b>. If your install maps a port (rather than using host networking), change the mapping to the same number. If the new port can't be used, Matinee goes back to the last port that worked and says so on Admin &gt; General.</p></details>
-<details><summary>How do I back up Matinee?</summary><p>Everything Matinee knows (settings, profiles, watch history) lives in its data folder, and it keeps its own backups there too. Copy that folder to another drive now and then.</p></details>
-<details><summary>Can I watch away from home?</summary><p>Yes, if you set up remote access yourself, for example a VPN into your home network. Matinee doesn't open your network to the internet on its own.</p></details>
-
-<h2 id="support">Still stuck?</h2>
-<p><a href="https://github.com/GreynetTech/GreynetTech.github.io/issues">Open an issue on GitHub</a>. Tell us which device and Matinee version you're using, what you did and what happened. Issues are public, so please don't include your server's address, passwords or other personal information.</p>
+<main>
+<svg aria-hidden="true" viewBox="0 0 200 24" fill="currentColor">
+<path d="M100 0Q101 11 112 12Q101 13 100 24Q99 13 88 12Q99 11 100 0Z"/>
+<path d="M0 12H76M124 12H200" stroke="currentColor" opacity=".65"/>
+</svg>
+<h1>Coming Soon</h1>
 </main>
-<footer>Matinee · <a href="why">Why Matinee</a> · <a href="download">Download</a> · <a href="getting-started">Get started</a> · <a href="help">Help</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></footer>
-<script src="site.js?v=7"></script>
 </body>
 </html>
